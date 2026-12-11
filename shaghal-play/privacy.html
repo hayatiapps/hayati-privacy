@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Shaghal · شغّل</title>
+<style>
+body{font-family:system-ui,-apple-system,'Segoe UI',Tahoma,Arial,sans-serif;max-width:760px;margin:0 auto;padding:24px 20px 48px;line-height:1.9;color:#1a1a1a;background:#fff}
+h1{font-size:1.6em} h2{font-size:1.25em;margin-top:1.6em} table{border-collapse:collapse;width:100%}
+td{border:1px solid #ccc;padding:8px;vertical-align:top} code{direction:ltr;unicode-bidi:embed}
+@media(prefers-color-scheme:dark){body{background:#111;color:#eee} td{border-color:#444}}
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Shaghal · شغّل (Google Play Edition)</h1>
+<p><strong>Effective date: 2026-12-09</strong></p>
+<p><strong>Developer:</strong> حياتي | Hayati Apps (Android port by Ahmed Hamada)</p>
+<p><strong>Contact:</strong> 01080256019ahmed@gmail.com</p>
+<p><strong>App:</strong> Shaghal — Google Play Edition (package <code>com.ahmed.shaghal</code>)</p>
+<p><strong>Original app:</strong> Shaghal by Youssef Alkhodary, MIT License</p>
+<h2>The short version</h2>
+<p>Shaghal (Play Edition) is a media player and local converter for media <strong>on your own device</strong>. It has <strong>no developer servers, no accounts, no ads, no analytics, and no tracking</strong>. Your media library is read and played locally on your phone and is never sent to the developer or to any third party.</p>
+<h2>What the app does with data</h2>
+<ul>
+<li><strong>Your media library</strong> (music and video files discovered through Android&#x27;s MediaStore, and files you import into the app&#x27;s own library folder) is scanned, organised by folder, and played <strong>entirely on your device</strong>. File names, artwork, and metadata never leave the phone.</li>
+<li><strong>Converted files</strong> are produced locally on your device with the bundled FFmpeg engine.</li>
+<li><strong>Settings and preferences</strong> (language, theme, glass style, favorites, last-played position) are stored only on your device.</li>
+<li>The app contains <strong>no advertising SDKs, no analytics libraries, and no crash-reporting services</strong>.</li>
+<li><strong>Downloads are restricted to allowed sources.</strong> The app downloads only (1) direct media file links you paste yourself, and (2) files you choose from the Internet Archive and Wikimedia Commons through their official public APIs, where the license (and, on Commons, the author attribution) is shown before you download. The files are fetched directly from those sources to your device; nothing passes through the developer, who operates no servers. This edition has <strong>no link extraction and no built-in browser</strong>, and it cannot download from YouTube or other video/social sites — those hosts are blocked in code.</li>
+</ul>
+<h2>Permissions — and why each one is requested</h2>
+<p>Verified against this edition&#x27;s shipped manifest (version 1.1.0-play):</p>
+<table>
+<tr><td>Permission</td><td>Why</td></tr>
+<tr><td><code>INTERNET</code></td><td>For the restricted downloads described above (direct links you paste, the Internet Archive and Wikimedia Commons APIs/files), The app does not browse the web and does not extract media from any site.</td></tr>
+<tr><td><code>ACCESS_NETWORK_STATE</code></td><td>Declared by the playback stack alongside <code>INTERNET</code>.</td></tr>
+<tr><td><code>READ_MEDIA_AUDIO</code>, <code>READ_MEDIA_VIDEO</code></td><td>To discover your device&#x27;s music and videos through MediaStore so the library can group them by folder. Requested when the library is used; if you deny it, only files you import manually are visible.</td></tr>
+<tr><td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code></td><td>To keep music playing in the background as a media-playback foreground service, with a visible notification.</td></tr>
+<tr><td><code>POST_NOTIFICATIONS</code></td><td>To show playback controls and download progress in notifications.</td></tr>
+<tr><td><code>WAKE_LOCK</code></td><td>To keep playback from being interrupted while audio is playing.</td></tr>
+</table>
+<p>Shaghal also declares an internal signature-level permission (<code>com.ahmed.shaghal.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION</code>) that exists only to protect the app&#x27;s own internal broadcast receivers; it grants no access to any data.</p>
+<p><strong>File access:</strong> Shaghal reads media through Android&#x27;s MediaStore and the system file picker (for manual imports). It requests no broad all-files access and does not request <code>READ_EXTERNAL_STORAGE</code>.</p>
+<h2>Data sharing</h2>
+<p>None. There is nothing to share: no data is collected by the developer, so no data is sold, shared, or disclosed to anyone.</p>
+<h2>Backup and deletion</h2>
+<p>Android cloud backup and device-to-device transfer are disabled for this app (<code>allowBackup=false</code> with full exclusion rules). Deleting the app&#x27;s storage or uninstalling it removes its library folder, favorites, and settings from the device; media files elsewhere on your device are untouched.</p>
+<h2>Copyright contact</h2>
+<p>Downloads are limited to direct links you paste and free-licensed Internet Archive / Wikimedia Commons items with license and attribution shown. If you believe content accessible through the app infringes your rights, contact <strong>01080256019ahmed@gmail.com</strong> with details and it will be reviewed promptly.</p>
+<h2>Children</h2>
+<p>Shaghal is a general media utility and does not knowingly collect data from anyone, including children.</p>
+<h2>Changes to this policy</h2>
+<p>If a future version changes any of the above, this policy will be updated and dated before that version is published.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: <strong>01080256019ahmed@gmail.com</strong></p>
+</body>
+</html>
